@@ -5,9 +5,14 @@ removed places fold away.
 
 ## Install
 
+Until this repository hosts a registry URL, install from this repo's source:
+
 ```powershell
 npx shadcn-svelte@latest add https://<registry-host>/r/number-roll.json
 ```
+
+The `<registry-host>` placeholder must be replaced with a real URL. **Do not publish or deploy
+with a placeholder in it.**
 
 ## Props
 
@@ -43,6 +48,10 @@ npx shadcn-svelte@latest add https://<registry-host>/r/number-roll.json
   the visitor's locale is unknown; then the visitor locale takes over unless `locales` is explicit.
 - The real formatted number is in an `sr-only` span; animated columns are `aria-hidden`.
 - Respects `prefers-reduced-motion` by snapping digits into place.
+
+This is a port, not a verbatim copy: the upstream React implementation is split here into
+`number-roll.svelte` plus an internal `digit.svelte`, because a Svelte snippet cannot be used as a
+component. Behaviour is intended to match; treat differences as bugs and report them.
 
 ## Source
 

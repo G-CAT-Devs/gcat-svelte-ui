@@ -21,7 +21,9 @@ customize the files it installs.
 | Component | Description | Source / licence |
 |---|---|---|
 | [`text-morph`](docs/components/text-morph.md) | Morph short changing labels by keeping shared letters in place | Hairline UI, MIT; see [ATTRIBUTIONS.md](ATTRIBUTIONS.md) |
-| [`number-roll`](docs/components/number-roll.md) | Odometer-style number transitions and formatting | Hairline UI, MIT; see [ATTRIBUTIONS.md](ATTRIBUTIONS.md) |
+| [`number-roll`](docs/components/number-roll.md) | Odometer-style number transitions and Intl formatting | Hairline UI, MIT; see [ATTRIBUTIONS.md](ATTRIBUTIONS.md) |
+
+Both are **ports**, not verbatim copies: the source is React `.tsx`, which SvelteKit cannot run.
 
 ## Quick start
 

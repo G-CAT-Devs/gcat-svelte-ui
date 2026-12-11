@@ -24,7 +24,7 @@ here, and MUST keep the source project's licence header in the component file it
 | Component here | Hairline source | Status | Notes |
 |---|---|---|---|
 | `text-morph` | https://hairlineui.com/ui/text-morph | ported | Longest-common-subsequence glyph morph. Behaviour preserved; React hooks replaced with Svelte 5 runes. |
-| `number-roll` | https://hairlineui.com/ui/number-roll | ported | Odometer digit columns. Behaviour preserved. |
+| `number-roll` | https://hairlineui.com/ui/number-roll | ported, **adapted** | Odometer digit columns. Keep Hairline's licence header. `number-roll.svelte` also defines an internal `digit.svelte`; the ported version is not line-for-line identical. |
 
 When you port a new Hairline component:
 

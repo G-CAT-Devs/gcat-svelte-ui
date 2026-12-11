@@ -4,6 +4,10 @@ Animated text that morphs between two strings by keeping shared letters in place
 
 ## Install
 
+No registry is hosted yet. Until one is announced, copy the component from
+`src/lib/components/ui/text-morph/` in this repository, or install from a local registry.
+When a real URL exists, the command will be:
+
 ```powershell
 npx shadcn-svelte@latest add https://<registry-host>/r/text-morph.json
 ```
