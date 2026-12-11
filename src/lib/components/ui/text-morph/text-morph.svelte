@@ -4,8 +4,8 @@
 	// Ported to Svelte 5 by GCAT. Behaviour kept; React idioms replaced with runes.
 
 	import { onMount } from 'svelte';
-import type { HTMLAttributes } from 'svelte/elements';
-import { cn } from '$lib/utils';
+	import type { HTMLAttributes } from 'svelte/elements';
+	import { cn } from '$lib/utils';
 
 type Glyph = { key: number; char: string };
 type Leaving = Glyph & { x: number; y: number };
