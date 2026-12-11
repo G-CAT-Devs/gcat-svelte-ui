@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "name": "text-morph",
+      "type": "registry:component",
+      "title": "Text Morph",
+      "description": "Letters shared between two texts slide to their new place; new letters rise from a blur; whole crossfades under 50% overlap.",
+      "files": [
+        {
+          "path": "src/lib/components/ui/text-morph/text-morph.svelte",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/lib/components/ui/text-morph/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [],
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "devDependencies": []
+    },
+    {
+      "name": "number-roll",
+      "type": "registry:component",
+      "title": "Number Roll",
+      "description": "Odometer-style digit columns that roll to the new value, with sliding places and reduced-motion support.",
+      "files": [
+        {
+          "path": "src/lib/components/ui/number-roll/number-roll.svelte",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/lib/components/ui/number-roll/index.ts",
+          "type": "registry:component"
+        }
+      ],
+      "registryDependencies": [],
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "devDependencies": []
+    }
+  ]
+}

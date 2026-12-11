@@ -1,0 +1,22 @@
+{
+  "name": "number-roll",
+  "type": "registry:component",
+  "title": "Number Roll",
+  "description": "Odometer-style digit columns that roll to the new value, with sliding places and reduced-motion support.",
+  "files": [
+    {
+      "path": "src/lib/components/ui/number-roll/number-roll.svelte",
+      "type": "registry:component"
+    },
+    {
+      "path": "src/lib/components/ui/number-roll/index.ts",
+      "type": "registry:component"
+    }
+  ],
+  "registryDependencies": [],
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "devDependencies": []
+}

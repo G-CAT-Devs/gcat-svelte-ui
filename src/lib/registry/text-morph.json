@@ -1,0 +1,22 @@
+{
+  "name": "text-morph",
+  "type": "registry:component",
+  "title": "Text Morph",
+  "description": "Letters shared between two texts slide to their new place; new letters rise from a blur; whole crossfades under 50% overlap.",
+  "files": [
+    {
+      "path": "src/lib/components/ui/text-morph/text-morph.svelte",
+      "type": "registry:component"
+    },
+    {
+      "path": "src/lib/components/ui/text-morph/index.ts",
+      "type": "registry:component"
+    }
+  ],
+  "registryDependencies": [],
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "devDependencies": []
+}

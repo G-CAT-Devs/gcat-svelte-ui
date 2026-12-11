@@ -1,0 +1,38 @@
+name: Component request
+description: Propose a new portable Svelte component
+labels: ["component"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: Who needs this and what should it help them do?
+      placeholder: A short description of the user/product problem.
+    validations:
+      required: true
+  - type: input
+    id: reference
+    attributes:
+      label: Reference URL
+      description: Link to the design/source if there is one.
+  - type: input
+    id: license
+    attributes:
+      label: Source licence
+      description: If derived from an external component, give the exact licence URL.
+  - type: textarea
+    id: states
+    attributes:
+      label: States and interactions
+      description: Describe variants, states, events, and keyboard behavior.
+    validations:
+      required: true
+  - type: checkboxes
+    id: requirements
+    attributes:
+      label: Requirements
+      options:
+        - label: Needs RTL support
+        - label: Needs dark mode
+        - label: Needs reduced-motion support
+        - label: Needs mobile layout
